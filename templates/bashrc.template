@@ -1,0 +1,7 @@
+# Shell initialization template
+export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin:/opt/flutter/bin:$HOME/.local/bin
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+export EDITOR=code
+alias k=kubectl
+alias d=docker
+alias dc=docker-compose
